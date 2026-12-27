@@ -1,0 +1,13 @@
+{
+  "name": "komsu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "sunucu.js",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "exec node --disable-warning=ExperimentalWarning sunucu.js"
+  }
+}
